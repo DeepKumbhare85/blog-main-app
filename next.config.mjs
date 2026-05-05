@@ -4,11 +4,11 @@ const nextConfig = {
     return [
       {
         source: '/blog',
-        destination: 'https://test-blog-app-6one.vercel.app/blog',
+        destination: 'https://test-blog-app-beta.vercel.app/blog',
       },
       {
         source: '/blog/:path*',
-        destination: 'https://test-blog-app-6one.vercel.app/blog/:path*',
+        destination: 'https://test-blog-app-beta.vercel.app/blog/:path*',
       },
     ]
   },
